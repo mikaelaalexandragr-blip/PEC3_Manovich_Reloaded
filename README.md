@@ -1,7 +1,7 @@
 # PEC3 — Manovich Reloaded
 
 **Autora:** Mikaela Alexandra García Rivero  
-**Asignatura:** [nombre de la asignatura]  
+**Asignatura:** Cultura Digital
 **Fecha:** diciembre de 2026  
 **Licencia:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
